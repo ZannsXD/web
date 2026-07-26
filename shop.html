@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Vanyla AI</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-animation">
+    <div class="bg-circle circle-1"></div>
+    <div class="bg-circle circle-2"></div>
+    <div class="bg-circle circle-3"></div>
+  </div>
+
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <nav class="navbar fixed top-0 left-0 right-0 z-50 px-6 py-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-bold gradient-text">Vanyla AI</a>
+      <div class="hidden lg:flex space-x-8">
+        <a href="index.html" class="nav-link hover:text-primary">Beranda</a>
+        <a href="shop.html" class="nav-link active hover:text-primary">Shop</a>
+        <a href="contact.html" class="nav-link hover:text-primary">Kontak</a>
+      </div>
+      <div class="hamburger lg:hidden" id="hamburger" aria-label="Buka menu">
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close"></i>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" class="mobile-link"><i data-lucide="home"></i> Beranda</a>
+    <a href="shop.html" class="mobile-link active"><i data-lucide="shopping-bag"></i> Shop</a>
+    <a href="contact.html" class="mobile-link"><i data-lucide="mail"></i> Kontak</a>
+  </div>
+
+  <header class="page-header">
+    <h1 class="text-4xl font-bold gradient-text mb-4" data-aos="fade-up">Shop Vanyla AI</h1>
+    <p class="text-slate-500 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+      Bot WhatsApp, jasa script, QR/QRIS, dan editing video — semua ada di sini.
+    </p>
+  </header>
+
+  <section class="pb-24 px-6">
+    <div class="container mx-auto">
+
+      <!-- Kategori Filter -->
+      <div class="category-filter" data-aos="fade-up" data-aos-delay="150">
+        <button class="category-btn active" data-filter="all">All<span class="count">(9)</span></button>
+        <button class="category-btn" data-filter="bot">Bot WhatsApp<span class="count">(3)</span></button>
+        <button class="category-btn" data-filter="jasa">Jasa Bot & Script<span class="count">(4)</span></button>
+        <button class="category-btn" data-filter="qr">QR / QRIS<span class="count">(1)</span></button>
+        <button class="category-btn" data-filter="edit">Edit Video<span class="count">(1)</span></button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="productGrid">
+
+        <!-- Produk 1: Sewa Bot Vanyla AI -->
+        <div class="product-card" data-category="bot" data-aos="fade-up" data-aos-delay="100">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/4cjkdd.jpg" alt="Sewa Bot Vanyla AI">
+            <div class="product-price-badge">Mulai Rp5.000</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Sewa Bot Vanyla AI</h3>
+            <p class="product-desc">Bot WhatsApp aktif langsung di grup kamu dengan berbagai fitur keren. Tersedia 3 pilihan paket.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="sewa">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 2: Premium Vanyla AI -->
+        <div class="product-card" data-category="bot" data-aos="fade-up" data-aos-delay="150">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/acf9ph.jpg" alt="Premium Vanyla AI">
+            <div class="product-price-badge">Mulai Rp2.000</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Premium Vanyla AI</h3>
+            <p class="product-desc">Akses premium unlimited, bisa pakai bot lewat private chat. Tersedia 3 pilihan paket.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="premium">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 3: Script Vanyla AI -->
+        <div class="product-card" data-category="bot" data-aos="fade-up" data-aos-delay="200">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/anu6ko.jpg" alt="Script Vanyla AI">
+            <div class="product-price-badge">Rp30.000</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Script Vanyla AI</h3>
+            <p class="product-desc">Beli source code lengkap script Vanyla AI untuk dipakai sendiri. Full akses tanpa batas.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="script">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 4: Jasa Jadi Bot -->
+        <div class="product-card" data-category="jasa" data-aos="fade-up" data-aos-delay="250">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/q7znx1.jpg" alt="Jasa Jadi Bot">
+            <div class="product-price-badge">Mulai Rp10.000</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Jasa Jadi Bot</h3>
+            <p class="product-desc">Dibuatkan bot WhatsApp baru dari nol, sesuai kebutuhanmu. Harga sesuai tingkat kesulitan.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="jadibot">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 5: Rename Script -->
+        <div class="product-card" data-category="jasa" data-aos="fade-up" data-aos-delay="300">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/ls2xb7.jpg" alt="Rename Script">
+            <div class="product-price-badge">Mulai Rp1.000</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Rename Script</h3>
+            <p class="product-desc">Ganti nama & tampilan (branding) pada script bot yang sudah ada. Hasil rapi dan cepat.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="rename">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 6: Fix Fitur -->
+        <div class="product-card" data-category="jasa" data-aos="fade-up" data-aos-delay="350">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/p610dr.jpg" alt="Fix Fitur">
+            <div class="product-price-badge">Sesuai Kesulitan</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Fix Fitur</h3>
+            <p class="product-desc">Perbaikan untuk fitur bot yang error atau tidak jalan. Harga sesuai tingkat kesulitan.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="fixfitur">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 7: Run Bot -->
+        <div class="product-card" data-category="jasa" data-aos="fade-up" data-aos-delay="400">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/in9cww.jpg" alt="Run Bot">
+            <div class="product-price-badge">Rp1.000</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Run Bot</h3>
+            <p class="product-desc">Dibantu jalankan (nyalakan) bot punyamu supaya online. Cepat dan praktis.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="runbot">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 8: Design QR / QRIS -->
+        <div class="product-card" data-category="qr" data-aos="fade-up" data-aos-delay="450">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/bwpq3k.jpg" alt="Design QR/QRIS">
+            <div class="product-price-badge">Mulai Rp500</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Design QR / QRIS</h3>
+            <p class="product-desc">Dibuatkan desain QR/QRIS baru atau edit yang sudah ada. Logo, warna, pola custom — semua bisa.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="qr">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 9: Paid Edit Alight Motion -->
+        <div class="product-card" data-category="edit" data-aos="fade-up" data-aos-delay="500">
+          <div class="product-image-wrapper">
+            <img src="https://files.catbox.moe/z4r5o2.jpg" alt="Paid Edit AM">
+            <div class="product-price-badge">Mulai Rp500</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Paid Edit Alight Motion</h3>
+            <p class="product-desc">Jasa edit video Alight Motion: JJ Basic, Sad/Bucin, Collab, MLBB, Loading Screen, HD Video/Foto, dan lainnya.</p>
+            <button class="btn btn-primary w-full btn-open-modal" data-product="edit">
+              <i data-lucide="shopping-cart" class="mr-2" style="width:18px;height:18px;"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT MODAL -->
+  <div class="product-modal" id="productModal">
+    <div class="product-modal-content">
+      <button class="product-modal-close" id="closeModalBtn">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="product-modal-image">
+        <img id="modalImage" src="" alt="Product Image">
+      </div>
+      <h2 class="product-modal-title" id="modalTitle"></h2>
+      <p class="product-modal-desc" id="modalDesc"></p>
+      <div class="product-modal-details" id="modalDetails"></div>
+      <div class="product-modal-actions">
+        <button class="btn btn-secondary" id="closeModalBtn2">
+          <i data-lucide="x-circle" class="mr-2" style="width:18px;height:18px;"></i> Tutup
+        </button>
+        <a id="modalOrderBtn" href="#" class="btn btn-primary" target="_blank">
+          <i data-lucide="message-circle" class="mr-2" style="width:18px;height:18px;"></i> Lanjut Order via WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="py-12 px-6 border-t border-blue-100">
+    <div class="container mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <a href="index.html" class="text-2xl font-bold gradient-text">Vanyla AI</a>
+          <p class="text-slate-500 mt-2">WhatsApp Bot Premium & Jasa Script</p>
+        </div>
+        <div class="flex space-x-6">
+          <a href="https://wa.me/6285769668470" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="message-circle"></i></a>
+          <a href="https://whatsapp.com/channel/0029Vak7RGtHwXbHCOZNmL0w" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="radio"></i></a>
+          <a href="https://chat.whatsapp.com/FAotNmeUw8bAh33pEwipBz" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="users"></i></a>
+        </div>
+      </div>
+      <div class="border-t border-blue-100 mt-8 pt-8 text-center text-slate-400 text-sm">
+        &copy; 2025 Vanyla AI. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
