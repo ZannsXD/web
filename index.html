@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanyla AI</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Background Animation -->
+  <div class="bg-animation">
+    <div class="bg-circle circle-1"></div>
+    <div class="bg-circle circle-2"></div>
+    <div class="bg-circle circle-3"></div>
+  </div>
+
+  <!-- Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar fixed top-0 left-0 right-0 z-50 px-6 py-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-bold gradient-text">Vanyla AI</a>
+
+      <div class="hidden lg:flex space-x-8">
+        <a href="index.html" class="nav-link active hover:text-primary">Beranda</a>
+        <a href="shop.html" class="nav-link hover:text-primary">Shop</a>
+        <a href="contact.html" class="nav-link hover:text-primary">Kontak</a>
+      </div>
+
+      <div class="hamburger lg:hidden" id="hamburger" aria-label="Buka menu">
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Dropdown Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" class="mobile-link active"><i data-lucide="home"></i> Beranda</a>
+    <a href="shop.html" class="mobile-link"><i data-lucide="shopping-bag"></i> Shop</a>
+    <a href="contact.html" class="mobile-link"><i data-lucide="mail"></i> Kontak</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero px-6">
+    <div class="container mx-auto">
+      <div class="hero-content flex flex-col lg:flex-row items-center justify-between gap-12">
+        <div class="logo-container" data-aos="fade-right" data-aos-delay="100">
+          <img src="https://i.pinimg.com/736x/9c/3c/b0/9c3cb01d75437a6e7545e8b3b0a365f2.jpg" alt="Vanyla AI" class="w-full h-full object-cover" />
+        </div>
+
+        <div class="text-center lg:text-left" data-aos="fade-left" data-aos-delay="200">
+          <h1 class="hero-title mb-4 gradient-text">
+            Vanyla AI
+          </h1>
+          <p class="hero-subtitle mb-8 text-slate-600">
+            <span id="typed"></span>
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="shop.html" class="btn btn-primary">
+              <i data-lucide="crown" class="mr-2" style="width:18px;height:18px;"></i> Lihat Paket
+            </a>
+            <a href="index.html#features" class="btn btn-secondary">
+              <i data-lucide="play-circle" class="mr-2" style="width:18px;height:18px;"></i> Lihat Fitur
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span class="scroll-text text-slate-500">Scroll Down</span>
+      <div class="scroll-icon"></div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="pb-20 px-6">
+    <div class="container mx-auto">
+      <div class="section-heading" data-aos="fade-up">
+        <h2 class="text-3xl md:text-4xl font-bold gradient-text mb-4">Fitur Unggulan</h2>
+        <p class="text-slate-500 max-w-2xl mx-auto">
+          Semua yang kamu butuhkan untuk mengelola grup WhatsApp jadi lebih rapi, aman, dan aktif 24 jam.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="feature-card p-8" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon icon-grad-sky-blue"><i data-lucide="zap"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Respon Cepat</h3>
+          <p class="text-slate-500">Waktu respons yang sangat cepat memastikan setiap pesan diproses secara instan, sehingga percakapan Anda tetap berjalan lancar.</p>
+        </div>
+
+        <div class="feature-card p-8" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon icon-grad-cyan-sky"><i data-lucide="shield-check"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Aman & Privat</h3>
+          <p class="text-slate-500">Enkripsi end-to-end dan kebijakan privasi yang ketat menjaga data Anda tetap aman serta bersifat rahasia setiap saat.</p>
+        </div>
+
+        <div class="feature-card p-8" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-icon bg-gradient-to-br from-blue-400 to-indigo-600"><i data-lucide="settings-2"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Dapat Disesuaikan</h3>
+          <p class="text-slate-500">Sesuaikan bot sesuai kebutuhan Anda dengan perintah, balasan, dan alur otomatisasi yang fleksibel.</p>
+        </div>
+
+        <div class="feature-card p-8" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon icon-grad-teal-cyan"><i data-lucide="sparkles"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Didukung Ai</h3>
+          <p class="text-slate-500">Kecerdasan buatan canggih mampu memahami konteks dan memberikan respons layaknya manusia untuk berbagai pertanyaan.</p>
+        </div>
+
+        <div class="feature-card p-8" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon bg-gradient-to-br from-indigo-400 to-blue-600"><i data-lucide="gauge"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Dashboard Analitik</h3>
+          <p class="text-slate-500">Analitik yang lengkap membantu Anda memantau penggunaan, performa bot, serta pola interaksi pengguna.</p>
+        </div>
+
+        <div class="feature-card p-8" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-icon icon-grad-sky-indigo"><i data-lucide="headphones"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Dukungan 24/7</h3>
+          <p class="text-slate-500">Tim dukungan kami siap membantu Anda selama 24 jam sehari, 7 hari seminggu untuk mengatasi berbagai kendala atau menjawab pertanyaan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section py-20 px-6">
+    <div class="cta-pattern"></div>
+    <div class="container mx-auto text-center relative z-10">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-6" data-aos="fade-up">Siap Upgrade WhatsApp Grup-mu?</h2>
+      <p class="text-xl text-white opacity-90 max-w-2xl mx-auto mb-8" data-aos="fade-up" data-aos-delay="100">
+        Pilih paket sewa atau premium yang paling cocok, atau konsultasikan kebutuhan jasa script dan editingmu.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="200">
+        <a href="shop.html" class="btn btn-primary px-8 py-4 text-lg">
+          <i data-lucide="rocket" class="mr-2" style="width:18px;height:18px;"></i> Lihat Paket
+        </a>
+        <a href="contact.html" class="btn bg-white text-gray-900 px-8 py-4 text-lg hover:bg-gray-100">
+          <i data-lucide="help-circle" class="mr-2" style="width:18px;height:18px;"></i> Tanya-tanya
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-blue-100">
+    <div class="container mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <a href="index.html" class="text-2xl font-bold gradient-text">Vanyla AI</a>
+          <p class="text-slate-500 mt-2">Simple WhatsApp Bot By Joyy</p>
+        </div>
+        <div class="flex space-x-6">
+          <a href="https://wa.me/6285769668470" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="message-circle"></i></a>
+          <a href="https://whatsapp.com/channel/0029Vak7RGtHwXbHCOZNmL0w" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="radio"></i></a>
+          <a href="https://chat.whatsapp.com/FAotNmeUw8bAh33pEwipBz" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="users"></i></a>
+        </div>
+      </div>
+      <div class="border-t border-blue-100 mt-8 pt-8 text-center text-slate-400 text-sm">
+        &copy; 2025 Vanyla AI. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Donation Notification -->
+  <div class="notification" id="notification">
+    <div class="notification-icon"><i data-lucide="gift"></i></div>
+    <div>
+      <div class="font-semibold">Dukung Kami!</div>
+      <div class="text-sm">Bantu pengembangan Vanyla AI lewat donasi</div>
+    </div>
+    <div class="notification-close" id="closeNotification"><i data-lucide="x"></i></div>
+  </div>
+
+  <!-- Donation Modal -->
+  <div class="modal" id="donationModal">
+    <div class="modal-content">
+      <div class="modal-close" id="closeModal"><i data-lucide="x"></i></div>
+      <h2 class="text-2xl font-bold text-slate-800 mb-4">Dukung Vanyla AI</h2>
+      <p class="text-slate-500 mb-6">
+        Donasimu membantu kami terus mengembangkan dan meningkatkan Vanyla AI. Scan QR di bawah atau klik tombol untuk donasi.
+      </p>
+      <img src="https://files.catbox.moe/ldk521.jpg" alt="QRIS Donation" class="mx-auto w-48 h-48 mb-6 rounded-lg border border-blue-100">
+      <a href="https://files.catbox.moe/ldk521.jpg" target="_blank" class="btn btn-primary w-full mb-4">
+        <i data-lucide="heart-handshake" class="mr-2" style="width:18px;height:18px;"></i> Donasi Sekarang
+      </a>
+      <p class="text-sm text-slate-400 text-center">Terima kasih atas dukunganmu! ❤️</p>
+    </div>
+  </div>
+
+  <audio id="notificationSound" src="https://files.catbox.moe/3evah0.mp3" preload="auto"></audio>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
