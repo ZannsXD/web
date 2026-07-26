@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak — Vanyla AI</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-animation">
+    <div class="bg-circle circle-1"></div>
+    <div class="bg-circle circle-2"></div>
+    <div class="bg-circle circle-3"></div>
+  </div>
+
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <nav class="navbar fixed top-0 left-0 right-0 z-50 px-6 py-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-bold gradient-text">Vanyla AI</a>
+      <div class="hidden lg:flex space-x-8">
+        <a href="index.html" class="nav-link hover:text-primary">Beranda</a>
+        <a href="shop.html" class="nav-link hover:text-primary">Shop</a>
+        <a href="contact.html" class="nav-link active hover:text-primary">Kontak</a>
+      </div>
+      <div class="hamburger lg:hidden" id="hamburger" aria-label="Buka menu">
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close"></i>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" class="mobile-link"><i data-lucide="home"></i> Beranda</a>
+    <a href="shop.html" class="mobile-link"><i data-lucide="shopping-bag"></i> Shop</a>
+    <a href="contact.html" class="mobile-link active"><i data-lucide="mail"></i> Kontak</a>
+  </div>
+
+  <header class="page-header">
+    <h1 class="text-4xl font-bold gradient-text mb-4" data-aos="fade-up">Hubungi Kami</h1>
+    <p class="text-slate-500 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+      Ada pertanyaan seputar bot, paket, atau jasa? Hubungi kami lewat salah satu channel di bawah ini.
+    </p>
+  </header>
+
+  <section class="pb-20 px-6">
+    <div class="container mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="feature-card p-8 text-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon icon-grad-teal-cyan mx-auto"><i data-lucide="message-circle"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Bot WhatsApp</h3>
+          <p class="text-slate-500 mb-4">Chat langsung dengan bot kami</p>
+          <a href="https://wa.me/6285168634921" class="btn btn-primary w-full"><i data-lucide="message-circle" class="mr-2" style="width:18px;height:18px;"></i> Chat Sekarang</a>
+        </div>
+
+        <div class="feature-card p-8 text-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon icon-grad-sky-blue mx-auto"><i data-lucide="users"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Join Grup</h3>
+          <p class="text-slate-500 mb-4">Gabung dan kenalan dengan user lain</p>
+          <a href="https://chat.whatsapp.com/LpvmyUQreMP8l8CX5mQEfs" class="btn btn-primary w-full"><i data-lucide="users" class="mr-2" style="width:18px;height:18px;"></i> Gabung Grup</a>
+        </div>
+
+        <div class="feature-card p-8 text-center" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-icon icon-grad-cyan-sky mx-auto"><i data-lucide="radio"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Channel</h3>
+          <p class="text-slate-500 mb-4">Update info dan berita terbaru</p>
+          <a href="https://whatsapp.com/channel/0029VadHPaCEquiSUOeQgT2u" class="btn btn-primary w-full"><i data-lucide="radio" class="mr-2" style="width:18px;height:18px;"></i> Ikuti Channel</a>
+        </div>
+
+        <div class="feature-card p-8 text-center" data-aos="fade-up" data-aos-delay="500">
+          <div class="feature-icon bg-gradient-to-br from-blue-400 to-indigo-600 mx-auto"><i data-lucide="headphones"></i></div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Owner</h3>
+          <p class="text-slate-500 mb-4">Hubungi langsung developer</p>
+          <a href="https://wa.me/6285168634922" class="btn btn-primary w-full"><i data-lucide="headphones" class="mr-2" style="width:18px;height:18px;"></i> Hubungi Owner</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-12 px-6 border-t border-blue-100">
+    <div class="container mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <a href="index.html" class="text-2xl font-bold gradient-text">Vanyla AI</a>
+          <p class="text-slate-500 mt-2">Simple WhatsApp Bot By Joyy</p>
+        </div>
+        <div class="flex space-x-6">
+          <a href="https://wa.me/6285168634921" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="message-circle"></i></a>
+          <a href="https://whatsapp.com/channel/0029VadHPaCEquiSUOeQgT2u" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="radio"></i></a>
+          <a href="https://chat.whatsapp.com/LpvmyUQreMP8l8CX5mQEfs" class="text-slate-400 hover:text-sky-600 transition-colors"><i data-lucide="users"></i></a>
+        </div>
+      </div>
+      <div class="border-t border-blue-100 mt-8 pt-8 text-center text-slate-400 text-sm">
+        &copy; 2025 Vanyla AI. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <div class="notification" id="notification">
+    <div class="notification-icon"><i data-lucide="gift"></i></div>
+    <div>
+      <div class="font-semibold">Dukung Kami!</div>
+      <div class="text-sm">Bantu pengembangan Vanyla AI lewat donasi</div>
+    </div>
+    <div class="notification-close" id="closeNotification"><i data-lucide="x"></i></div>
+  </div>
+
+  <div class="modal" id="donationModal">
+    <div class="modal-content">
+      <div class="modal-close" id="closeModal"><i data-lucide="x"></i></div>
+      <h2 class="text-2xl font-bold text-slate-800 mb-4">Dukung Vanyla AI</h2>
+      <p class="text-slate-500 mb-6">
+        Donasimu membantu kami terus mengembangkan dan meningkatkan Vanyla AI. Scan QR di bawah atau klik tombol untuk donasi.
+      </p>
+      <img src="https://files.catbox.moe/ldk521.jpg" alt="QRIS Donation" class="mx-auto w-48 h-48 mb-6 rounded-lg border border-blue-100">
+      <a href="https://files.catbox.moe/ldk521.jpg" target="_blank" class="btn btn-primary w-full mb-4">
+        <i data-lucide="heart-handshake" class="mr-2" style="width:18px;height:18px;"></i> Donasi Sekarang
+      </a>
+      <p class="text-sm text-slate-400 text-center">Terima kasih atas dukunganmu! ❤️</p>
+    </div>
+  </div>
+
+  <audio id="notificationSound" src="https://files.catbox.moe/3evah0.mp3" preload="auto"></audio>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
